@@ -21,3 +21,5 @@ i do not do request comissions. <br>
 
  <br>
 </details></div>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31qbd5qqmrjhfesajh3wlauobdvq&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=f5c793&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
