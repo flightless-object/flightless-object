@@ -1,20 +1,23 @@
 
-<img  src="https://github.com/user-attachments/assets/f2c9bdbe-9ad3-4a50-8a7f-b49e915a06be" align="left" width="310"/>
 
-  <br>
+<img src="https://github.com/user-attachments/assets/0a65c945-118b-4897-842a-bf2092cea4bd" align="left" width="310"/>
 
-<br>  &ensp;&ensp; $\color{#a51fee}{\text{and i}}$ $\color{#be32f6}{\text{think to}}$ $\color{#e2bdf1}{\text{myself,}}$<br>
-&ensp;&ensp;&ensp;&ensp; $\color{#a51fee}{\text{what}}$ $\color{#be32f6}{\text{a}}$ $\color{#e2bdf1}{\text{wonderful world!}}$  &ensp;&ensp;<img src="https://pixels.crd.co/assets/images/gallery101/9f58aa60.gif?v=29416114"><br><br>
- <img src="https://github.com/user-attachments/assets/b55280f3-9d64-4b15-a7f5-22db5598a19a" width=230>
 
-<img src="https://github.com/user-attachments/assets/8f0f6698-574e-4d36-9fa7-df26824860eb" align="left"> <img src="https://github.com/user-attachments/assets/8956005b-fc12-473a-b1bd-1ae9d8d395c8" align="center"><br><br><img src="https://github.com/user-attachments/assets/2e34b951-33d4-4452-b243-81f6c0994219" width="179" align="left">[![Hits](https://hits.sh/github.com/hiopes.svg?label=cute&extraCount=-15000&color=e2bdf1&labelColor=8f46ad)](https://hits.sh/github.com/hiopes)<br> 
+
+ <img src="https://github.com/user-attachments/assets/4b516145-0ac9-4902-8d9d-38119ee3f05d" width="240" />
+ 
+<img src="https://github.com/user-attachments/assets/021d839f-5337-48c1-96b7-0ea53e6ac1d2"
+align="left"> <img src="https://github.com/user-attachments/assets/85ddd06d-8727-468d-9db9-6ae86f7f16c6"
+align="center"><br><br>[![Hits](https://hits.sh/github.com/hiopes.svg?label=guitar&extraCount=-15000&color=db9540&labelColor=ffc174)](https://hits.sh/github.com/hiopes)<br> 
 
 <div align="left"><details>
 <summary> 
-    <img src="https://github.com/user-attachments/assets/e84ef953-4bfd-47ae-a030-9e27a55341e9" alt="">
+    <img src="https://github.com/user-attachments/assets/07c7c845-e660-4dd5-96be-7c17c0bc3f55"
+alt="">
   <p></p>
 </summary>
- text<br>
+i do not do request comissions. <br>
+  ask before forking @gemapradana atabook (stanleyparable)<br>
 
  <br>
 </details></div>
